@@ -21,7 +21,7 @@ pip install googletrans==4.0.0-rc1 --break-system-packages
 ### Quick Start
 ```bash
 # Use the improved version (recommended)
-python translate_po_improved.py your_file.po
+python translate_po.py your_file.po
 
 # Or the original version
 python translate_po.py your_file.po
@@ -29,31 +29,30 @@ python translate_po.py your_file.po
 
 ### Command Line Options
 ```bash
-python translate_po_improved.py <input.po> [target_lang] [source_lang] [output.po]
+python translate_po.py <input.po> [target_lang] [source_lang] [output.po]
 ```
 
 ### Examples
 
 **Translate to Arabic (default):**
 ```bash
-python translate_po_improved.py my_odoo_module.po
-# or specify explicitly
-python translate_po_improved.py my_odoo_module.po ar
+
+python translate_po.py my_odoo_module.po ar
 ```
 
 **Translate to Spanish:**
 ```bash
-python translate_po_improved.py my_odoo_module.po es
+python translate_po.py my_odoo_module.po es
 ```
 
 **Translate from French to German:**
 ```bash
-python translate_po_improved.py my_odoo_module.po de fr
+python translate_po.py my_odoo_module.po de fr
 ```
 
 **Custom output file:**
 ```bash
-python translate_po_improved.py my_odoo_module.po ar en arabic_translation.po
+python translate_po.py my_odoo_module.po ar en arabic_translation.po
 ```
 
 ## 📋 Language Codes
