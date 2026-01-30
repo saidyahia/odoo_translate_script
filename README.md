@@ -210,7 +210,7 @@ If Arabic translation still doesn't work:
 
 1. **Run in verbose mode:**
 ```bash
-python translate_po_improved.py your_file.po ar 2>&1 | tee translation.log
+python translate_po.py your_file.po ar 2>&1 | tee translation.log
 ```
 
 2. **Check what library is being used:**
@@ -241,13 +241,13 @@ If one doesn't work, try the other option from the installation section
 pip install deep-translator --break-system-packages
 
 # Basic usage (translate to Arabic)
-python translate_po_improved.py myfile.po
+python translate_po.py myfile.po
 
 # Translate to Spanish
-python translate_po_improved.py myfile.po es
+python translate_po.py myfile.po es
 
 # Full command with all options
-python translate_po_improved.py input.po ar en output.po
+python translate_po.py input.po ar en output.po
 ```
 
 ---
