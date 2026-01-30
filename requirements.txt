@@ -1,0 +1,7 @@
+# Choose ONE of the following (deep-translator is recommended):
+
+# Option 1: deep-translator (More reliable, recommended)
+deep-translator
+
+# Option 2: googletrans (Alternative)
+# googletrans==4.0.0-rc1
